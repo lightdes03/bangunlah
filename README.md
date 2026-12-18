@@ -8,7 +8,7 @@ counts the moves. A Malay voice tells you "Bangunlah! Dah pagi!"
 
 ## Download
 
-**[Bangunlah-0.4.apk](Bangunlah-0.4.apk)** (v0.4, Android)
+**[Download Bangunlah-0.4.apk](https://github.com/lightdes03/bangunlah/raw/main/Bangunlah-0.4.apk)** (v0.4, Android)
 
 The full illustrated guide is in [Bangunlah-0.4-Guide.pdf](Bangunlah-0.4-Guide.pdf).
 
